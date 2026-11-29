@@ -1,0 +1,81 @@
+{
+  "title": "Terms of Service",
+  "updated": "January 2026",
+  "sections": [
+    {
+      "id": "introduction",
+      "title": "1. Introduction",
+      "html": "<p>Welcome to Starvius. These Terms of Service (&quot;Terms&quot;) govern your use of our website located at starvius.co.uk (the &quot;Site&quot;) and the business technology services provided by Starvius (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;).</p><p>By accessing our website or engaging our services, you agree to be bound by these Terms. If you disagree with any part of the terms, you may not access the service.</p>"
+    },
+    {
+      "id": "definitions",
+      "title": "2. Definitions",
+      "html": "<ul><li><strong>&quot;Client&quot;</strong> refers to the individual or entity engaging Starvius for services.</li><li><strong>&quot;Services&quot;</strong> refers to the business technology consultancy, system implementation, automation, and related services provided by Starvius.</li><li><strong>&quot;Deliverables&quot;</strong> refers to the final systems, configurations, code, or reports created for the Client.</li><li><strong>&quot;Agreement&quot;</strong> refers to the contract or proposal signed by the Client, which incorporates these Terms.</li></ul>"
+    },
+    {
+      "id": "scope-of-services",
+      "title": "3. Scope of Services",
+      "html": "<p>Starvius provides business technology consultancy services across five main pillars:</p><ul><li><strong>Digital Infrastructure Setup:</strong> Building websites, e-commerce platforms, and CRM systems.</li><li><strong>Automation &amp; AI Integration:</strong> Implementing workflows and AI tools to reduce manual labor.</li><li><strong>Business Systems Implementation:</strong> Setting up POS, inventory management, and operational software.</li><li><strong>Online Presence &amp; Visibility:</strong> Technical SEO, analytics setup, and digital footprint optimization.</li><li><strong>Ongoing Support &amp; Optimisation:</strong> Technical maintenance, security updates, and system performance tuning.</li></ul><p>The specific scope of work for each project will be detailed in a separate Proposal or Statement of Work (SOW) provided to the Client. Any changes to the scope must be agreed upon in writing and may result in additional fees.</p>"
+    },
+    {
+      "id": "client-responsibilities",
+      "title": "4. Client Responsibilities",
+      "html": "<p>To ensure the success of the project, the Client agrees to:</p><ul><li>Provide all necessary access to accounts (e.g., hosting, API keys, software admin panels) in a timely manner.</li><li>Deliver required content and data assets within agreed timelines.</li><li>Review and approve system configurations and deliverables promptly to avoid project delays.</li><li>Ensure that all materials and data provided to Starvius do not infringe on any third-party intellectual property rights.</li></ul>"
+    },
+    {
+      "id": "fees-payment",
+      "title": "5. Fees, Invoicing, and Payment",
+      "html": "<p><strong>Payment Terms:</strong> Invoices are due upon receipt unless otherwise specified in the Agreement. A deposit is typically required before implementation work commences.</p><p><strong>Late Payments:</strong> We reserve the right to suspend services if payments are not made within 14 days of the due date.</p><p><strong>Refunds:</strong> Due to the nature of technical implementation and the labor involved, payments are generally non-refundable once work has commenced, except as explicitly stated in specific contract terms.</p>"
+    },
+    {
+      "id": "intellectual-property",
+      "title": "6. Intellectual Property",
+      "html": "<p>Upon full payment of all fees, the Client shall own the intellectual property rights to the final Deliverables created specifically for them (e.g., website code, custom scripts, system configurations).</p><p>Starvius retains the right to use the Deliverables for our portfolio, case studies, and internal knowledge base. We also retain ownership of any pre-existing tools, frameworks, or code libraries used to create the Deliverables.</p>"
+    },
+    {
+      "id": "confidentiality",
+      "title": "7. Confidentiality",
+      "html": "<p>Both parties agree to keep confidential all non-public information disclosed by the other party (&quot;Confidential Information&quot;). This includes business strategies, technical architecture, customer data, and pricing. This obligation survives the termination of this Agreement.</p>"
+    },
+    {
+      "id": "warranties",
+      "title": "8. Warranties and Disclaimers",
+      "html": "<p>Starvius warrants that services will be performed in a professional and workmanlike manner.</p><p><strong>Disclaimer:</strong> Except as expressly stated, we make no guarantees regarding specific business outcomes (e.g., specific revenue increases, third-party software uptime) as these depend on external factors and third-party platforms outside our control.</p>"
+    },
+    {
+      "id": "limitation-liability",
+      "title": "9. Limitation of Liability",
+      "html": "<p>To the maximum extent permitted by law, Starvius shall not be liable for any indirect, incidental, special, or consequential damages, including loss of profits, data, or business opportunities, arising out of or in connection with our services. Our total liability shall not exceed the amount paid by the Client to Starvius in the six (6) months preceding the claim.</p>"
+    },
+    {
+      "id": "indemnification",
+      "title": "10. Indemnification",
+      "html": "<p>The Client agrees to indemnify and hold Starvius harmless from any claims, damages, or expenses arising from the Client's use of the Deliverables, breach of these Terms, or infringement of third-party rights caused by materials provided by the Client.</p>"
+    },
+    {
+      "id": "termination",
+      "title": "11. Term and Termination",
+      "html": "<p><strong>Term:</strong> This Agreement commences on the date of acceptance and continues until the completion of services or termination by either party.</p><p><strong>Termination:</strong> Either party may terminate the agreement with written notice as specified in the proposal (typically 30 days for ongoing support services). Upon termination, the Client must pay for all services rendered up to the termination date.</p>"
+    },
+    {
+      "id": "third-party-services",
+      "title": "12. Third-Party Services",
+      "html": "<p>Our services may involve integrating with third-party tools (e.g., cloud hosting, payment gateways, SaaS platforms). We are not responsible for the availability, performance, or terms of service of these third-party providers. Costs for third-party subscriptions are the responsibility of the Client unless otherwise agreed.</p>"
+    },
+    {
+      "id": "data-protection",
+      "title": "13. Data Protection & Privacy",
+      "html": "<p>We process personal data in accordance with our Privacy Policy and applicable Data Protection Laws (including GDPR). By using our services, you consent to such processing and warrant that all data provided by you is accurate.</p>"
+    },
+    {
+      "id": "governing-law",
+      "title": "14. Governing Law",
+      "html": "<p>These Terms shall be governed by and construed in accordance with the laws of England and Wales. Any disputes arising under or in connection with these Terms shall be subject to the exclusive jurisdiction of the courts of England and Wales.</p>"
+    },
+    {
+      "id": "amendments",
+      "title": "15. Amendments & Contact",
+      "html": "<p>We reserve the right to modify these Terms at any time. We will provide notice of significant changes by posting the new Terms on this site.</p><p>If you have any questions about these Terms, please contact us at:<br><a href=\"mailto:hello@starvius.co.uk\">hello@starvius.co.uk</a></p>"
+    }
+  ]
+}
