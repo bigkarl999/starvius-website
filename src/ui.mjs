@@ -153,7 +153,7 @@ export function layout(page) {
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${escape(title)}</title><meta name="description" content="${escape(page.description)}">
 ${page.noindex ? '<meta name="robots" content="noindex, follow">' : `<link rel="canonical" href="${escape(url)}">`}
-<meta name="theme-color" content="#041b20"><meta name="google-site-verification" content="D0cqwgHG-3umyn_d-mD8UcLyWo8ev3U-TVAUAE3xigw">
+<meta name="theme-color" content="#04141d"><meta name="google-site-verification" content="D0cqwgHG-3umyn_d-mD8UcLyWo8ev3U-TVAUAE3xigw">
 <meta property="og:type" content="website"><meta property="og:locale" content="en_GB"><meta property="og:site_name" content="Starvius">
 <meta property="og:url" content="${escape(url)}"><meta property="og:title" content="${escape(title)}"><meta property="og:description" content="${escape(page.description)}">
 <meta property="og:image" content="${share}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A turquoise and ivory ribbon sculpture by Starvius">

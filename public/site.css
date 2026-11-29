@@ -22,16 +22,16 @@
 :root {
   --ink: #12282a;
   --muted: #435b5b;
-  --dark: #041b20;
-  --deep: #01161b;
-  --pale: #e5f5ef;
-  --mint: #a0ebd9;
-  --paper: #f9f8f2;
-  --warm: #f0f0e8;
+  --dark: #04141d;
+  --deep: #020e16;
+  --pale: #e4f6fb;
+  --mint: #00d4ff;
+  --paper: #f7fafb;
+  --warm: #edf3f6;
   --line: #c5cfca;
-  --teal: #155c57;
-  --light: #f5f6ed;
-  --dark-muted: #bdd0cc;
+  --teal: #006d8a;
+  --light: #f4f8fa;
+  --dark-muted: #b9cdd6;
   --wrap: 82rem;
   --gutter: clamp(1.25rem, 5.2vw, 6rem);
   --space: clamp(4.25rem, 8vw, 8.25rem);
@@ -137,7 +137,7 @@ h2 em {
   letter-spacing: -0.025em;
 }
 ::selection {
-  background: #a4efda;
+  background: #a6efff;
   color: #0c3131;
 }
 .wrap {
@@ -210,10 +210,10 @@ h2 em {
 }
 .button-primary {
   background: var(--mint);
-  color: #082c2c;
+  color: #021a22;
 }
 .button-primary:hover {
-  background: #c1f9e9;
+  background: #5be3ff;
 }
 .button-dark {
   background: #093436;
@@ -696,12 +696,12 @@ details[open] > summary .plus-upright {
   max-width: 34rem;
 }
 .approach {
-  background: #103032;
+  background: #0a2431;
   color: var(--light);
 }
 .approach .section-intro > p:not(.eyebrow),
 .approach .steps p {
-  color: #c0d2cd;
+  color: #bcd0da;
 }
 .steps {
   list-style: none;
@@ -731,7 +731,7 @@ details[open] > summary .plus-upright {
   width: 0.8rem;
   display: block;
   border: 1px solid #a3dec9;
-  background: #103032;
+  background: #0a2431;
   margin-top: 0.38rem;
   border-radius: 50%;
   z-index: 1;
@@ -1539,3 +1539,25 @@ details[open] > summary .plus-upright {
     scroll-behavior: auto !important;
   }
 }
+
+/* Modern layer: logo-cyan accents, glow and glass */
+::selection { background: #a6efff; color: #021a22; }
+.site-header { backdrop-filter: blur(14px) saturate(140%); -webkit-backdrop-filter: blur(14px) saturate(140%); }
+.hero::before {
+  content: ''; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  background:
+    radial-gradient(60% 70% at 78% 45%, rgba(0, 212, 255, 0.20), transparent 70%),
+    radial-gradient(40% 50% at 8% 100%, rgba(0, 212, 255, 0.08), transparent 70%);
+}
+.hero h1 em {
+  background: linear-gradient(100deg, #00d4ff 10%, #8af0ff 90%);
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent; color: transparent;
+  padding-right: 0.08em;
+}
+.button { border-radius: 999px; }
+.button-primary { box-shadow: 0 0 0 0 rgba(0, 212, 255, 0), 0 8px 28px -10px rgba(0, 212, 255, 0.65); }
+.button-primary:hover { box-shadow: 0 10px 34px -8px rgba(0, 212, 255, 0.85); }
+.button-dark { background: #062a38; }
+.button-dark:hover { background: #0b4358; }
+@media (prefers-reduced-motion: reduce) { .button:hover { transform: none; } }
