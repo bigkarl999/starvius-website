@@ -34,7 +34,7 @@ export function projectPage(project) {
     <div class="lead-content">${eyebrow('Our work / ' + project.sector)}<h1>${escape(project.name)}</h1><p class="lede">${escape(project.description)}</p></div></div></div>
     <article class="case-body"><div class="wrap"><div class="case-mat mat-${project.image}"><div class="browser-frame"><span class="browser-chrome" aria-hidden="true"><i></i><i></i><i></i></span>${projectImage(project, true)}</div></div>
     <div class="case-text section-space"><aside><h2>Project scope</h2><ul>${project.scope.map((s) => '<li>' + escape(s) + '</li>').join('')}</ul>${textLink(project.link, project.url)}</aside><div class="prose"><p class="case-intro">${escape(project.intro)}</p>${project.sections.map(([title, body]) => `<h2>${escape(title)}</h2><p>${escape(body)}</p>`).join('')}
-    <p class="next-project">${textLink('Next project: ' + other.name, projectPath(other))}</p></div></div></div></article>${invite()}`;
+    <p class="next-project">${textLink('Read about ' + other.name, projectPath(other))}</p></div></div></div></article>${invite()}`;
 }
 
 export function about() {

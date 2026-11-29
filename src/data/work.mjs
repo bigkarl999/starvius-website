@@ -60,7 +60,7 @@ export const projects = [
       ],
       [
         'Making it findable',
-        'Starvius’s published project scope also covers technical SEO and Google setup. The public website is available to explore below.',
+        'The brief also covers technical SEO and Google setup, so someone who hears about MedDocCall can find the right place to ask about an appointment.',
       ],
     ],
   },

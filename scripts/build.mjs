@@ -33,8 +33,10 @@ function apacheConfig() {
   const lines = [
     'Options -Indexes -MultiViews',
     'DirectoryIndex index.html',
+    'DirectorySlash Off',
     'ErrorDocument 404 /404.html',
     'RewriteEngine On',
+    'RewriteOptions AllowNoSlash',
     'RewriteCond %{HTTP_HOST} ^www\\.starvius\\.co\\.uk$ [NC]',
     'RewriteRule ^ https://starvius.co.uk%{REQUEST_URI} [R=301,L,NE]',
     ...Object.entries(redirects).map(

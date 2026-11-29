@@ -36,7 +36,7 @@ export function serviceDetail(service) {
       <div class="service-symbol" aria-hidden="true">${icon(service.icon, 110)}</div></div></div></div>
     <section class="section-space"><div class="wrap split-layout"><div class="section-intro">${eyebrow('What’s involved')}<h2>How we <em>can help.</em></h2></div><dl class="detail-list">${service.includes.map(([name, detail]) => `<div><dt>${escape(name)}</dt><dd>${escape(detail)}</dd></div>`).join('')}</dl></div></section>
     <section class="example-band"><div class="wrap split-layout"><div>${eyebrow('An example')}<h2>${escape(service.question)}</h2></div>
-      <div class="example-copy"><p>${escape(service.example)}</p>${service.id === 'business-systems' ? textLink('Explore retail and grocery systems', retailPath) : textLink('Related service: ' + related.name, servicePath(related))}</div></div></section>${invite()}`;
+      <div class="example-copy"><p>${escape(service.example)}</p>${service.id === 'business-systems' ? textLink('Explore retail and grocery systems', retailPath) : textLink(related.name, servicePath(related))}</div></div></section>${invite()}`;
 }
 
 export function retail() {
